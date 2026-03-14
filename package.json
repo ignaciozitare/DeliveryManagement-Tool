@@ -1,0 +1,16 @@
+{
+  "name": "worksuite",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api":            "npm run dev --workspace=apps/api",
+    "dev:web":            "npm run dev --workspace=apps/web",
+    "dev:deploy-planner": "npm run dev --workspace=apps/deploy-planner",
+    "build:all":          "npm run build --workspaces",
+    "test":               "npm run test --workspaces --if-present"
+  }
+}
